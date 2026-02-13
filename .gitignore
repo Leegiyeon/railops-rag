@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv/
+venv/
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Build/cache
+.pytest_cache/
+.mypy_cache/
+
+# Local artifacts
+answer.json
+
+# Runtime data (Milvus/MinIO/etcd) and local assets
+data/etcd/
+data/minio/
+data/milvus/
+data/pdfs/
+data/models/
