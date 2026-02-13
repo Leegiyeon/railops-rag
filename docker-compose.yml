@@ -72,7 +72,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: local-rag-api
+    container_name: railops-rag-api
     environment:
       MILVUS_HOST: milvus
       MILVUS_PORT: 19530

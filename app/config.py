@@ -3,7 +3,7 @@ from pydantic_settings import BaseSettings
 
 
 class Settings(BaseSettings):
-    app_name: str = "local-rag-service"
+    app_name: str = "railops-rag-service"
 
     milvus_host: str = Field(default="milvus", alias="MILVUS_HOST")
     milvus_port: str = Field(default="19530", alias="MILVUS_PORT")

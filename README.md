@@ -1,11 +1,11 @@
-# local-llm RAG (llama.cpp + Milvus + KURE-v1)
+# railops-rag (llama.cpp + Milvus + KURE-v1)
 
 Qwen2.5-3B(`llama.cpp`) + Milvus + `nlpai-lab/KURE-v1` 임베딩으로 PDF 기반 RAG를 실행합니다.
 
 ## 디렉토리 구조
 
 ```text
-local-llm/
+railops-rag/
 ├── app/
 │   ├── config.py
 │   ├── main.py
@@ -129,4 +129,3 @@ docker compose logs -f rag-api
 - `INGEST_BATCH_SIZE` (기본: `32`)
 - `MILVUS_COLLECTION` (기본: `pdf_rag_chunks`)
 - `LLAMA_MODEL_FILE` (기본: `qwen2.5-3b/qwen2.5-3b-instruct-q4_k_m.gguf`)
-
